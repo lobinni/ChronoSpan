@@ -5,10 +5,6 @@
 (Studionet). Only the current instance is recorded; earlier deployments were
 retired and their references removed from this repository.
 
-**This folder is the GenLayer submission.** Everything needed to lint, test,
-deploy and verify the Intelligent Contract is here; nothing from
-[`../frontend/`](../frontend/README.md) ships with it.
-
 > Every command in this document runs from `intelligent/`.
 
 Leap-second aware UTC interval arithmetic as a GenLayer Intelligent Contract.
